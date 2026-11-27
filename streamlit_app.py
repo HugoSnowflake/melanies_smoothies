@@ -43,7 +43,7 @@ if ingredients_list:
         st.subheader(fruit_chosen + ' Nutrition Information')
         #fruityvice_response = requests.get("https://www.smoothiefroot.com/api/fruit/{search_on}")
       
-        smoothiefroot_response = requests.get("https://www.smoothiefroot.com/api/fruit/{search_on}")
+        smoothiefroot_response = requests.get("https://www.smoothiefroot.com/api/fruit/" + search_on)
         #st.text(smoothiefroot_response.json())
         sf_df = st.dataframe(data=smoothiefroot_response.json(), use_container_width=True)
 
